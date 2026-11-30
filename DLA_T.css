@@ -341,7 +341,8 @@
 }
 
 /* ===== TEMPLATE 3 (sin anidados) ===== */
-.template3 {
+.template3,
+.template4 {
   position: relative !important;
   max-width: 495px !important;
   margin: 20px auto !important;
@@ -467,3 +468,64 @@
   color: var(--grupo-color, #5ec8d8) !important;
   font-size: 16px !important;
 }
+
+/* ===== TEMPLATE 4 ===== */
+/* Reutiliza .template3 para el contenedor, .t3-tipo-top/.t3-tipo
+   para la cabecera, .separador para las líneas y .firma para el crédito. */
+.template4 .heading {
+  text-align: center;
+  padding: 10px 12px 8px;
+  margin: 0;
+}
+.template4 .title {
+  color: var(--grupo-color, var(--color-group, #5ec8d8));
+  font-family: 'Allura', 'Brush Script MT', 'Segoe Script', cursive;
+  font-size: 34px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  line-height: 0.9;
+  margin: 0;
+  padding: 0;
+}
+.template4 .subtitle {
+  font-size: 10px;
+  font-style: italic;
+  letter-spacing: 0.5px;
+  margin: -2px 0 0;
+  padding: 0;
+  opacity: 0.75;
+  line-height: 1;
+}
+.template4 .content {
+  padding: 12px 28px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  text-align: justify;
+}
+.template4 .details {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 12px 14px;
+}
+.template4 .detail {
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--grupo-color, var(--color-group, #3a3a3a));
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--grupo-color, var(--color-group, #5ec8d8));
+  font-size: 11px;
+  text-align: center;
+  line-height: 1.1;
+}
+.template4 .date {
+  font-weight: bold;
+}
+.template4 .location,
+.template4 .participants {
+  cursor: pointer;
+}
+
