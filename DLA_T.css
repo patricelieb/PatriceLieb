@@ -503,4 +503,5 @@
   justify-content: center !important;
   text-align: center !important;
   line-height: 1.05 !important;
+  color: var(--grupo-color, var(--color-group, #5ec8d8)) !important;
 }
