@@ -470,6 +470,13 @@
 }
 
 /* ===== TEMPLATE 4 ===== */
+.t4 .card-bx {
+  border-top: none !important;
+  border-radius: 0 0 8px 8px !important;
+  padding-top: 8px !important;
+  position: relative !important;
+}
+
 .t4 .tit-bx {
   font-weight: 400 !important;
   font-family: 'Allura', 'Brush Script MT', 'Segoe Script', cursive !important;
