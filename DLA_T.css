@@ -483,17 +483,22 @@
   font-size: 34px !important;
   letter-spacing: 1px !important;
   line-height: 0.85 !important;
-  margin: 4px 0 0 0 !important;
+  margin: 4px 0 6px 0 !important;
   background: transparent !important;
   color: var(--grupo-color, var(--color-group, #5ec8d8)) !important;
 }
 
-.t4 .subtit-bx {
+.t4 .card-bx .subtit-bx {
   font-style: normal !important;
   font-size: 10px !important;
-  margin: -8px 0 10px 0 !important;
+  margin: -6px 0 8px 0 !important;
   opacity: 0.75 !important;
   line-height: 1 !important;
+}
+
+.t4 .card-bx .subtit-bx:empty {
+  display: none !important;
+  margin: 0 !important;
 }
 
 .t4 .info-row {
