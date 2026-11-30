@@ -476,7 +476,7 @@
   font-size: 34px !important;
   letter-spacing: 1px !important;
   line-height: 0.9 !important;
-  margin: 4px 0 2px 0 !important;
+  margin: 4px 0 0 0 !important;
   background: transparent !important;
   color: var(--grupo-color, var(--color-group, #5ec8d8)) !important;
 }
@@ -484,7 +484,7 @@
 .t4 .subtit-bx {
   font-style: normal !important;
   font-size: 10px !important;
-  margin: 0 0 10px 0 !important;
+  margin: -4px 0 10px 0 !important;
   opacity: 0.75 !important;
 }
 
