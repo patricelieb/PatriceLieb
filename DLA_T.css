@@ -340,7 +340,7 @@
   text-align: left;
 }
 
-/* ===== TEMPLATE 3 (sin anidados) ===== */
+/* ===== TEMPLATE 3 ===== */
 .template3,
 .t4 {
   position: relative !important;
@@ -469,10 +469,7 @@
   font-size: 16px !important;
 }
 
-/* ===== T4 ===== */
-/* Reutiliza las clases originales siempre que cumplen la misma función:
-   .tipo-top, .tipo, .card-bx, .side-bx, .tit-bx, .subtit-bx,
-   .info-item, .separador, .txt-bx y .firma. */
+/* ===== TEMPLATE 4 ===== */
 .t4 {
   max-width: 480px;
   margin: 20px auto;
