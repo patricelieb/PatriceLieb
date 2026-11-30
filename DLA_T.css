@@ -470,12 +470,6 @@
 }
 
 /* ===== TEMPLATE 4 ===== */
-.t4 .card-bx {
-  border-top: none;
-  border-radius: 0 0 8px 8px;
-  padding-top: 8px;
-}
-
 .t4 .tit-bx {
   font-weight: 400 !important;
   font-family: 'Allura', 'Brush Script MT', 'Segoe Script', cursive !important;
@@ -483,31 +477,30 @@
   letter-spacing: 1px !important;
   line-height: 0.9 !important;
   margin: 4px 0 2px 0 !important;
+  background: transparent !important;
+  color: var(--grupo-color, var(--color-group, #5ec8d8)) !important;
 }
 
 .t4 .subtit-bx {
   font-style: normal !important;
   font-size: 10px !important;
   margin: 0 0 10px 0 !important;
+  opacity: 0.75 !important;
 }
 
 .t4 .info-row {
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  margin: 12px 0;
+  display: flex !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  padding: 12px 12px 14px !important;
+  position: static !important;
+  flex-direction: row !important;
 }
 
 .t4 .info-item.fecha {
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
+  text-align: center !important;
   line-height: 1.05 !important;
-  padding: 0 !important;
-}
-
-.t4 .info-item.fecha span {
-  display: block;
-  text-align: center;
-  line-height: 1.05;
 }
