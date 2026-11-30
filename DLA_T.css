@@ -470,29 +470,44 @@
 }
 
 /* ===== TEMPLATE 4 ===== */
-.t4 {
-  max-width: 480px;
-  margin: 20px auto;
+.t4 .card-bx {
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  padding-top: 8px;
 }
 
-/* Ajustes propios de la presentación de template4 */
 .t4 .tit-bx {
-  color: var(--grupo-color, var(--color-group, #5ec8d8));
-  font-family: 'Allura', 'Brush Script MT', 'Segoe Script', cursive;
-  font-size: 34px;
-  font-weight: 400;
-  letter-spacing: 1px;
-  line-height: 0.9;
-  margin: 4px 0 2px;
-  text-transform: none;
+  font-weight: 400 !important;
+  font-family: 'Allura', 'Brush Script MT', 'Segoe Script', cursive !important;
+  font-size: 34px !important;
+  letter-spacing: 1px !important;
+  line-height: 0.9 !important;
+  margin: 4px 0 2px 0 !important;
 }
 
 .t4 .subtit-bx {
-  font-size: 10px;
-  margin: 0 0 14px;
-  line-height: 1.1;
+  font-style: normal !important;
+  font-size: 10px !important;
+  margin: 0 0 10px 0 !important;
 }
 
-.t4 .txt-bx {
-  padding: 10px 10px;
+.t4 .info-row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.t4 .info-item.fecha {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1.05 !important;
+  padding: 0 !important;
+}
+
+.t4 .info-item.fecha span {
+  display: block;
+  text-align: center;
+  line-height: 1.05;
 }
